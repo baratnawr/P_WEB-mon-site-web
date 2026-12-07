@@ -1,0 +1,76 @@
+/* Le formulaire reste centré et ses champs grandissent avec la page. */
+.coordonnees {
+    padding: var(--marge-section) var(--marge);
+}
+
+.coordonnees h1 {
+    margin-bottom: clamp(24px, 4vw, 40px);
+    text-align: center;
+}
+
+#formulaire-contact {
+    display: grid;
+    gap: 16px;
+    max-width: 30rem;
+    margin: 0 auto;
+}
+
+.champ {
+    display: grid;
+    gap: 5px;
+}
+
+.champ label {
+    font-weight: 600;
+}
+
+.champ input,
+.champ textarea,
+#formulaire-contact button {
+    min-height: 44px;
+    border: 1px solid var(--bordure);
+    border-radius: var(--arrondi);
+    color: var(--texte);
+    font: inherit;
+}
+
+.champ input,
+.champ textarea {
+    width: 100%;
+    padding: 10px 12px;
+    background: #fff;
+}
+
+.champ textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+#formulaire-contact button {
+    justify-self: end;
+    width: min(100%, 13rem);
+    padding: 8px 14px;
+    border-color: var(--accent);
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#formulaire-contact button:hover {
+    background: #583c1c;
+}
+
+#etat-formulaire {
+    margin: 0;
+}
+
+#etat-formulaire:empty {
+    position: absolute;
+}
+
+@media (max-width: 420px) {
+    #formulaire-contact button {
+        width: 100%;
+    }
+}

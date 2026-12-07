@@ -1,0 +1,164 @@
+/* Couleurs, dimensions et styles partagés par les quatre pages. */
+:root {
+    --fond-exterieur: #e8e6e2;
+    --fond: #faf9f6;
+    --bandeau: #e1dfda;
+    --image: #d5d2cd;
+    --bordure: #c4beb5;
+    --texte: #26231f;
+    --accent: #745126;
+    --marge: clamp(16px, 4vw, 48px);
+    --ecart: clamp(16px, 2.5vw, 28px);
+    --marge-section: clamp(32px, 6vw, 70px);
+    --arrondi: 6px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background: var(--fond-exterieur);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: var(--fond);
+    color: var(--texte);
+    font: 1rem/1.55 Arial, sans-serif;
+}
+
+main {
+    flex: 1;
+    min-width: 0;
+}
+
+h1 {
+    margin: 0;
+    font: 400 clamp(2.25rem, 6vw, 4rem)/1.08 Georgia, serif;
+}
+
+a {
+    color: inherit;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+
+.entete,
+.pied-de-page {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+    padding: 12px var(--marge);
+    background: var(--bandeau);
+}
+
+.entete {
+    border-bottom: 1px solid var(--bordure);
+    height: 100px;
+}
+
+.logo {
+    flex: none;
+}
+
+.logo img {
+    display: block;
+    object-fit: contain;
+    height: 150px;
+    width: 150px;
+}
+
+.entete nav,
+.pied-de-page nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px clamp(14px, 3vw, 36px);
+}
+
+nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.pied-de-page {
+    border-top: 1px solid var(--bordure);
+}
+
+.pied-de-page nav {
+    margin-left: auto;
+}
+
+.reseaux {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+/* Chaque figure regroupe une image et sa légende sous l’image. */
+figure {
+    min-width: 0;
+    margin: 0;
+}
+
+.photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    border-radius: var(--arrondi);
+    background: var(--image);
+    object-fit: cover;
+    object-position: center;
+}
+
+figcaption {
+    width: 88%;
+    margin: 8px auto 0;
+    padding: 7px 12px;
+    border-radius: var(--arrondi);
+    background: var(--bandeau);
+    font-size: .9375rem;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 580px) {
+    .entete,
+    .pied-de-page {
+        flex-wrap: wrap;
+    }
+
+    .entete {
+        gap: 4px 16px;
+    }
+
+    .entete nav {
+        width: 100%;
+    }
+
+    .pied-de-page nav {
+        margin-left: 0;
+    }
+}

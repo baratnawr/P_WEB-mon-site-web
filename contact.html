@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nous contacter | Maison GT</title>
+    <link rel="stylesheet" href="media/css/commun.css">
+    <link rel="stylesheet" href="media/css/contact.css">
+</head>
+<body>
+    <header class="entete">
+        <a class="logo" href="index.html">
+            <img src="media/image/logo.png" alt="Maison GT – accueil" width="" height="">
+        </a>
+        <nav aria-label="Navigation principale">
+            <a href="index.html">Accueil</a>
+            <a href="contenu.html">Contenu</a>
+            <a href="contact.html" aria-current="page">Nous contacter</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="coordonnees" aria-labelledby="titre-page">
+            <h1 id="titre-page">Contactez-nous</h1>
+
+            <form id="formulaire-contact">
+                <div class="champ">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" autocomplete="family-name" required>
+                </div>
+
+                <div class="champ">
+                    <label for="prenom">Prénom</label>
+                    <input type="text" id="prenom" name="prenom" autocomplete="given-name" required>
+                </div>
+
+                <div class="champ">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+
+                <button type="submit">Envoyer</button>
+                <p id="etat-formulaire" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pied-de-page">
+        <small>© Maison GT</small>
+        <nav aria-label="Navigation de pied de page">
+            <a href="contact.html" aria-current="page">Nous contacter</a>
+            <a href="auteur.html">Auteur</a>
+        </nav>
+            <div class="reseaux" aria-label="Réseaux sociaux">
+                <span title="Facebook" aria-label="Facebook" role="img">f</span>
+                <span title="Instagram" aria-label="Instagram" role="img">◎</span>
+                <span title="X" aria-label="X" role="img">𝕏</span>
+            </div>
+    </footer>
+</body>
+</html>

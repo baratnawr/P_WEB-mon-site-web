@@ -1,0 +1,70 @@
+/* Une seule grille pour la galerie. Une colonne par défaut sur téléphone. */
+.galerie {
+    padding: var(--marge-section) var(--marge);
+    
+}
+
+.galerie h1 {
+    margin-bottom: clamp(24px, 4.5vw, 52px);
+    text-align: center;
+}
+
+.grille-photos {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: var(--ecart);
+}
+
+.photo-centree .photo,
+.photo-large-gauche .photo,
+.photo-large-droite .photo {
+    aspect-ratio: 2.1 / 1;
+}
+
+.photo-centree figcaption,
+.photo-large-gauche figcaption,
+.photo-large-droite figcaption {
+    width: min(88%, 18rem);
+}
+
+/* Deux colonnes sur tablette, dans l’ordre des photos. */
+@media (min-width: 600px) and (max-width: 879px) {
+    .grille-photos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Douze colonnes permettent de reproduire les rangées de la maquette. */
+@media (min-width: 880px) {
+    .grille-photos {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: var(--ecart) clamp(12px, 1.6vw, 18px);
+    }
+
+    .grille-photos > figure {
+        grid-column: var(--colonnes, span 4);
+    }
+
+    .photo-centree {
+        --colonnes: 4 / span 6;
+    }
+
+    .photo-large-gauche {
+        --colonnes: 1 / span 7;
+    }
+
+    .photo-petite-droite {
+        --colonnes: 9 / span 4;
+        align-self: center;
+    }
+
+    .photo-petite-gauche {
+        --colonnes: 1 / span 4;
+        align-self: center;
+    }
+
+    .photo-large-droite {
+        --colonnes: 6 / span 7;
+    }
+}

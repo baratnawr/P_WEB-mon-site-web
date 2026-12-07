@@ -1,0 +1,38 @@
+/* Le texte et le portrait se placent côte à côte sur grand écran. */
+.auteur {
+    padding: var(--marge-section) var(--marge);
+}
+
+.auteur h1 {
+    margin-bottom: clamp(24px, 5vw, 56px);
+}
+
+.presentation {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(22px, 5vw, 60px);
+}
+
+.biographie {
+    max-width: 54ch;
+    font: clamp(1.05rem, 2vw, 1.2rem)/1.65 Georgia, serif;
+}
+
+.biographie p {
+    margin: 0 0 1em;
+}
+
+.biographie p:last-child {
+    margin-bottom: 0;
+}
+
+.presentation figcaption {
+    width: min(88%, 18rem);
+}
+
+@media (max-width: 650px) {
+    .presentation {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

@@ -72,6 +72,8 @@
     gap: var(--ecart);
 }
 
+
+
 @media (max-width: 640px) {
     .cartes-collection {
         grid-template-columns: 1fr;

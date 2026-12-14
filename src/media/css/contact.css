@@ -43,7 +43,7 @@
 
 .champ textarea {
     min-height: 150px;
-    resize: vertical;
+    resize:none;
 }
 
 #formulaire-contact button {

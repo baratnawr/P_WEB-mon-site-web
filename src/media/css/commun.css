@@ -151,19 +151,16 @@ figcaption:hover{
 }
 
 @media (max-width: 580px) {
-    .entete,
-    .pied-de-page {
-        flex-wrap: wrap;
-    }
-
+    
     .entete {
         gap: 4px 16px;
     }
 
-    .entete nav {
+    .entete {
         width: 100%;
     }
 
+    
     .pied-de-page nav {
         margin-left: 0;
     }

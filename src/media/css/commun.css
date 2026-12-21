@@ -27,8 +27,6 @@ body {
     min-height: 100vh;
     margin: 0 auto;
     background: var(--fond);
-    color: var(--texte);
-    font: 1rem/1.55 Arial, sans-serif;
 }
 
 main {
@@ -110,7 +108,6 @@ nav a[aria-current="page"] {
 
 .reseaux {
     display: flex;
-    align-items: center;
     gap: 12px;
     font-size: 1.25rem;
     font-weight: bold;
